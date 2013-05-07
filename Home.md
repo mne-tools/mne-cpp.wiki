@@ -4,6 +4,6 @@ Welcome to the mne-cpp wiki!
 
 1. Compile Qt
 
-* Windows
-* Linux
-* MacOSX
+* [Windows](https://github.com/mne-tools/mne-cpp/wiki/1.-Compile-Qt#windows)
+* [Linux](https://github.com/mne-tools/mne-cpp/wiki/1.-Compile-Qt#linux)
+* [Mac OS X](https://github.com/mne-tools/mne-cpp/wiki/1.-Compile-Qt#mac-os-x)
