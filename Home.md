@@ -6,3 +6,8 @@ Welcome to the mne-cpp wiki!
 * [Windows](https://github.com/mne-tools/mne-cpp/wiki/1.-Building-Qt5#windows)
 * [Linux](https://github.com/mne-tools/mne-cpp/wiki/1.-Building-Qt5#linux)
 * [Mac OS X](https://github.com/mne-tools/mne-cpp/wiki/1.-Building-Qt5#mac-os-x)
+
+**[2. Install Qt Creator](https://github.com/mne-tools/mne-cpp/wiki/2.-Install-Qt-Creator)**
+* [Windows](https://github.com/mne-tools/mne-cpp/wiki/2.-Install-Qt-Creator#windows)
+* [Linux](https://github.com/mne-tools/mne-cpp/wiki/2.-Install-Qt-Creator#linux)
+* [Mac OS X](https://github.com/mne-tools/mne-cpp/wiki/2.-Install-Qt-Creator#mac-os-x)
