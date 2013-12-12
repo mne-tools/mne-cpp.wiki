@@ -1,4 +1,4 @@
-## Content
+# Content
 
 **[1. Build Qt5](https://github.com/mne-tools/mne-cpp/wiki/1.-Build-Qt5)** ([Windows](https://github.com/mne-tools/mne-cpp/wiki/1.-Build-Qt5#windows)/[Linux](https://github.com/mne-tools/mne-cpp/wiki/1.-Build-Qt5#linux)/[Mac OS X](https://github.com/mne-tools/mne-cpp/wiki/1.-Build-Qt5#mac-os-x))
 
