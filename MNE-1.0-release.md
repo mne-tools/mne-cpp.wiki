@@ -1,5 +1,4 @@
-MNE1.0 release plan
-===================
+### MNE1.0 release plan
 
 
 Phase           | Original plan | Updated plan | Realized
