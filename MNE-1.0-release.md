@@ -18,7 +18,7 @@ Final Release   | 1st Jun 2014  |       -      |     -
 4. read / save projection (operator)
 
 ### Feature List: data processing
-1. filter
+1. ~~overlap-add filtering~~
 2. projection
 3. compensation
 4. averaging
@@ -31,3 +31,9 @@ Final Release   | 1st Jun 2014  |       -      |     -
 4. butterfly plot
 
 ### Next Steps
+1. Class RawSettings
+a. Restore Setting from QSettings object
+b. In classes that use QSettings object (MainWindow,RawDelegate,RawModel), set newly set QSettings value so that they are stored in local environment
+2. Introduce Options dialog to change all RawSettings in order to modify all parameters
+3. Introduce MNEOperator creation dialog to apply each to a desired channel
+4. Sort channels, show specific kind of channel only
