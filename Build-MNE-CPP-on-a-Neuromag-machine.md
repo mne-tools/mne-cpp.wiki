@@ -11,4 +11,5 @@ Replacing the this line in src/corelib/thread/qmutex_unix.cpp
 with
 
 ``# define FUTEX_WAIT 0``
+
 ``# define FUTEX_WAKE 1``
