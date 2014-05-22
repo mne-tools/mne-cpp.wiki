@@ -5,7 +5,7 @@ Qt 5
 Futex Error (RHEL 5.1 with gcc 4.1.2 compiler)
 
 Replacing the this line in src/corelib/thread/qmutex_unix.cpp
-# include <linux/futex.h>
+``# include <linux/futex.h>``
 with
-# define FUTEX_WAIT 0
-# define FUTEX_WAKE 1
+``# define FUTEX_WAIT 0``
+``# define FUTEX_WAKE 1``
