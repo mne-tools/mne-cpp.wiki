@@ -1,3 +1,5 @@
+  Warning: You should know what you are doing and be familiar with the Neuromag system!
+
 ## Qt 5
 
 ./configure -no-xcb -no-eglfs -no-directfb -no-linuxfb -no-kms -no-glib -no-gui -no-widgets -no-opengl -no-openssl -opensource -nomake examples -prefix /home/neuromag/RT_MNE_CPP/Qt/Qt5.3.0
