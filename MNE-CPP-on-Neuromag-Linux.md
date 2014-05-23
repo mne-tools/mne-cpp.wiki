@@ -17,6 +17,7 @@ with
 ## Firewall Configuration
 
 Open port 4217 & 4218 and add allowed clients by editing /etc/sysconfig/iptables. Insert the following:
+
 -A RH-Firewall-1-INPUT -m state --state NEW -m tcp -p tcp --dport 4217 -j ACCEPT
 -A RH-Firewall-1-INPUT -m state --state NEW -m tcp -p tcp --dport 4218 -j ACCEPT
 -A RH-Firewall-1-INPUT -s ipofyourclient -m tcp -p tcp --dport 4217 -j ACCEPT
