@@ -31,6 +31,7 @@ run ``qmake -r``
 
 run ``make``
 
+start ``mne_rt_server``
 
 ## Firewall Configuration
 
