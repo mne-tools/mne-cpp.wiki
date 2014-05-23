@@ -27,6 +27,10 @@ edit mne-cpp.pri
 
 comment withGui out: ``#MNECPP_CONFIG += withGui``
 
+run ``qmake -r``
+
+run ``make``
+
 
 ## Firewall Configuration
 
