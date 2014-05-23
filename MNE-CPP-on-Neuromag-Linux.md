@@ -25,7 +25,7 @@ Download MNE-CPP
 
 edit mne-cpp.pri
 
-comment withGui out: ''#MNECPP_CONFIG += withGui''
+comment withGui out: ``#MNECPP_CONFIG += withGui``
 
 
 ## Firewall Configuration
