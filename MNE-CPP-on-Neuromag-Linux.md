@@ -14,6 +14,20 @@ with
 
 ``# define FUTEX_WAKE 1``
 
+It is no problem when during the Qt5 build error occure. Since only qmake and the most important libraries are needed.
+Finish installation with:
+make install
+
+
+## MNE-CPP
+
+Download MNE-CPP
+
+edit mne-cpp.pri
+
+comment withGui out: ''#MNECPP_CONFIG += withGui''
+
+
 ## Firewall Configuration
 
 Open port 4217 & 4218 and add allowed clients by editing /etc/sysconfig/iptables. Insert the following:
