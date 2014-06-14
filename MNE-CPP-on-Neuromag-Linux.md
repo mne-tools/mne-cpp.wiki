@@ -30,7 +30,7 @@ Finish installation with:
 
 ## MNE-CPP
 
-Download MNE-CPP
+### Download MNE-CPP
 
 Edit _mne-cpp.pri_ by commenting _withGui_ out:
 > ``#MNECPP_CONFIG += withGui``
