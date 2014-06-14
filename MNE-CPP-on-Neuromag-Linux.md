@@ -67,15 +67,15 @@ Therefor connect to the collectors running on the real-time computers:
 > telnet megacq collector
 
 Authorize uyour self:
-> pass ***
+> PASS ***
 
 Check the status by typing (They should be setup but not measuring. If this is not the case run a simple dummy project using the neuromag acqusition software, afterwards they will be setup.):
-> stat
+> STAT
 
 Check the values of the variables by typing:
-> stat
+> VARS
 
 Save the variables in a text file and make sure that they are after you are finished the same (your colleagues will appreciate this)
 
-
-
+You can change variable names by typing
+> VARA <var> = <value>
