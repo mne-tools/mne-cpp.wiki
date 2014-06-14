@@ -32,11 +32,13 @@ Finish installation with:
 
 Download MNE-CPP
 
-edit mne-cpp.pri
+edit _mne-cpp.pri_
 
-comment withGui out: ``#MNECPP_CONFIG += withGui``
+comment _withGui_ out:
+> ``#MNECPP_CONFIG += withGui``
 
-run ``qmake -r``
+run:
+> qmake -r
 
 run ``make``
 
