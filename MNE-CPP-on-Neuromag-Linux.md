@@ -15,12 +15,12 @@ Futex Error (RHEL 5.1 with gcc 4.1.2 compiler)
 
 You can fix this error by replacing following line in src/corelib/thread/qmutex_linux.cpp
 
-> # include <linux/futex.h>
+> ``# include <linux/futex.h>``
 
 with
 
-> # define FUTEX_WAIT 0
-> # define FUTEX_WAKE 1
+> ``# define FUTEX_WAIT 0``
+> ``# define FUTEX_WAKE 1``
 
 It is no problem when during the Qt5 build error occure. Since only qmake and the most important libraries are needed.
 Finish installation with:
