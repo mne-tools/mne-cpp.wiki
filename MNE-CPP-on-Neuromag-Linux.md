@@ -33,7 +33,7 @@ Finish the installation with:
 ### Download MNE-CPP
 
 Edit _mne-cpp.pri_ by commenting _withGui_ out:
-> #MNECPP_CONFIG += withGui
+    #MNECPP_CONFIG += withGui
 
 run:
 > qmake -r
