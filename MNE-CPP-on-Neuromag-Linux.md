@@ -40,7 +40,7 @@ run:
 
 > make
 
-After that edit your .bashrc :
+After that edit your .bashrc:
 
 
 start ``mne_rt_server``
