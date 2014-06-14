@@ -96,3 +96,7 @@ All available commands you'll find by typing:
 
 You can leave the collectors by typing:
 > QUIT
+
+### Neuromag Acqusition
+
+It's recommended to start the Neuromag Acquisition program. The software will be remotely controlled by MNE-X since the collectors mirror the instructions received. You can use the Neuromag data display to check your MNE-X measurements.
