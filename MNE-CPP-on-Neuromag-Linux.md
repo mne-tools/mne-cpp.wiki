@@ -65,6 +65,7 @@ Hints:
 Therefor connect to the collectors running on the real-time computers:
 
 > telnet megacq collector
+> pass h*****22
 
 
 
