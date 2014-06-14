@@ -66,7 +66,7 @@ Therefor connect to the collectors running on the real-time computers:
 
 > telnet megacq collector
 
-Authorize uyour self:
+Authorize your self:
 > PASS ***
 
 Check the status by typing (They should be setup but not measuring. If this is not the case run a simple dummy project using the neuromag acqusition software, afterwards they will be setup.):
@@ -79,3 +79,6 @@ Save the variables in a text file and make sure that they are after you are fini
 
 You can change variable names by typing
 > VARA ``<var> = <value>``
+
+Switch on the monitoring to follow all interactions with the real-time computers:
+> MONI ON
