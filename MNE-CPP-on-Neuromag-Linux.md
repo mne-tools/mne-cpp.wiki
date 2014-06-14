@@ -78,4 +78,4 @@ Check the values of the variables by typing:
 Save the variables in a text file and make sure that they are after you are finished the same (your colleagues will appreciate this)
 
 You can change variable names by typing
-> VARA <var> = <value>
+> VARA ``<var> = <value>``
