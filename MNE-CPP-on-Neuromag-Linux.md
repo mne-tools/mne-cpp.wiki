@@ -94,7 +94,7 @@ Therefor connect to the collectors running on the real-time computers:
 
 or
 
-> telnet localhost 11122
+> telnet ip.of.megacq 11122
 
 
 Authorize your self:
