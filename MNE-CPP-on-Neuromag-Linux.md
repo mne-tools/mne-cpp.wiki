@@ -63,6 +63,7 @@ If all previous steps were successfully processed you are now able to run _mne_r
 Hints:
 * You can use telnet to monitor the interaction of _mne_rt_server_ with the neuromag machine:
 Therefor connect to the collectors running on the real-time computers:
+
 > telnet megacq collector
 
 
