@@ -32,15 +32,16 @@ Finish installation with:
 
 Download MNE-CPP
 
-edit _mne-cpp.pri_
-
-comment _withGui_ out:
+Edit _mne-cpp.pri_ by commenting _withGui_ out:
 > ``#MNECPP_CONFIG += withGui``
 
 run:
 > qmake -r
 
-run ``make``
+> make
+
+After that edit your .bashrc :
+
 
 start ``mne_rt_server``
 
