@@ -92,6 +92,11 @@ Therefor connect to the collectors running on the real-time computers:
 
 > telnet megacq collector
 
+or
+
+> telnet localhost 11122
+
+
 Authorize your self:
 > PASS ***
 
