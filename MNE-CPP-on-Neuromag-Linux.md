@@ -65,9 +65,11 @@ Hints:
 Therefor connect to the collectors running on the real-time computers:
 
 > telnet megacq collector
+
+Authorize uyour self:
 > pass ***
 
-Check the status by typing
+Check the status by typing:
 > stat
 
 
