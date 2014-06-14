@@ -15,12 +15,12 @@ Futex Error (RHEL 5.1 with gcc 4.1.2 compiler)
 
 You can fix this error by replacing following line in src/corelib/thread/qmutex_linux.cpp
 
-> ``# include <linux/futex.h>``
+    # include <linux/futex.h>
 
 with
 
-> ``# define FUTEX_WAIT 0``
-> ``# define FUTEX_WAKE 1``
+    # define FUTEX_WAIT 0
+    # define FUTEX_WAKE 1
 
 You can ignore further Qt5 build errors. Since only qmake and the most important libraries are needed.
 Finish the installation with:
@@ -74,13 +74,10 @@ After that edit your .bashrc:
 
 Open port 4217 & 4218 and add allowed clients by editing /etc/sysconfig/iptables. Insert the following:
 
--A RH-Firewall-1-INPUT -m state --state NEW -m tcp -p tcp --dport 4217 -j ACCEPT
-
--A RH-Firewall-1-INPUT -m state --state NEW -m tcp -p tcp --dport 4218 -j ACCEPT
-
--A RH-Firewall-1-INPUT -s ip.of.your.client -m tcp -p tcp --dport 4217 -j ACCEPT
-
--A RH-Firewall-1-INPUT -s ip.of.your.client -m tcp -p tcp --dport 4218 -j ACCEPT
+    -A RH-Firewall-1-INPUT -m state --state NEW -m tcp -p tcp --dport 4217 -j ACCEPT
+    -A RH-Firewall-1-INPUT -m state --state NEW -m tcp -p tcp --dport 4218 -j ACCEPT
+    -A RH-Firewall-1-INPUT -s ip.of.your.client -m tcp -p tcp --dport 4217 -j ACCEPT
+    -A RH-Firewall-1-INPUT -s ip.of.your.client -m tcp -p tcp --dport 4218 -j ACCEPT
 
 
 ## run _mne_rt_server_
