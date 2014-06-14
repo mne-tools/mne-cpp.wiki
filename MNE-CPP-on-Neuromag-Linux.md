@@ -75,10 +75,16 @@ Check the status by typing (They should be setup but not measuring. If this is n
 Check the values of the variables by typing:
 > VARS
 
-Save the variables in a text file and make sure that they are after you are finished the same (your colleagues will appreciate this)
+Save the variables in a text file and make sure that they are the same after you have finished (your colleagues will appreciate this)
 
 You can change variable names by typing
 > VARA ``<var> = <value>``
 
 Switch on the monitoring to follow all interactions with the real-time computers:
 > MONI ON
+
+You can start the acqusition manually with:
+> MEAS
+
+And stopping it again with:
+> STOP
