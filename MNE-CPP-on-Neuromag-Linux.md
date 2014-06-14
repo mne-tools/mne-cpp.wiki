@@ -69,7 +69,7 @@ Therefor connect to the collectors running on the real-time computers:
 Authorize uyour self:
 > pass ***
 
-Check the status by typing (They should be setup but not measuring. If this is not the case run a simple dummy project using the nueromag acqusition software, afterwards they will be setup.):
+Check the status by typing (They should be setup but not measuring. If this is not the case run a simple dummy project using the neuromag acqusition software, afterwards they will be setup.):
 > stat
 
 Check the value of the variables by typing:
