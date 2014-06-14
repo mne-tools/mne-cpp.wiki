@@ -40,11 +40,11 @@ run:
 
 > make
 
+### Edit .bashrc
 After that edit your .bashrc:
 
 
-
-## Firewall Configuration
+### Firewall Configuration
 
 Open port 4217 & 4218 and add allowed clients by editing /etc/sysconfig/iptables. Insert the following:
 
