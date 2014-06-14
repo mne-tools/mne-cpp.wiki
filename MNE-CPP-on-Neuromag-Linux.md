@@ -43,9 +43,9 @@ run:
 ### Edit .bashrc
 After that edit your .bashrc:
 
-> #
-> # Qt
-> #
+> ``#``
+> ``# Qt``
+> ``#``
 > export QT_HOME=/home/neuromag/RT_MNE_CPP/Qt/Qt5.3.0
 > if [[ $QT_HOME && ${QT_HOME-_} ]]; then
 >     PATH=$PATH:$QT_HOME/bin
@@ -56,9 +56,9 @@ After that edit your .bashrc:
 >     fi
 > fi
 
-> #
-> #  MNE-CPP
-> #
+> ``#``
+> ``#  MNE-CPP``
+> ``#``
 > export MNE_CPP=/home/neuromag/RT_MNE_CPP/Git_Repos/mne-cpp
 > if [[ $MNE_CPP && ${MNE_CPP-_} ]]; then
 >     PATH=$PATH:$MNE_CPP/bin
