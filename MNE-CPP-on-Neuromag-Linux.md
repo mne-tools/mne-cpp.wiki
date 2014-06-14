@@ -90,3 +90,6 @@ You can start the acqusition manually with:
 
 And stopping it again with:
 > STOP
+
+You can leave the collectors by typing:
+> QUIT
