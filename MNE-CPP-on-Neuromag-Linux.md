@@ -58,7 +58,7 @@ Open port 4217 & 4218 and add allowed clients by editing /etc/sysconfig/iptables
 
 
 ### run _mne_rt_server_
-If all previous steps were successfully processed you now are able to run _mne_rt_server_ - well done :)!
+If all previous steps were successfully processed you are now able to run _mne_rt_server_ - well done :)!
 
 
 
