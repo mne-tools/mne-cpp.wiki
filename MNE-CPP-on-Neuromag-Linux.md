@@ -72,9 +72,10 @@ Authorize uyour self:
 Check the status by typing (They should be setup but not measuring. If this is not the case run a simple dummy project using the neuromag acqusition software, afterwards they will be setup.):
 > stat
 
-Check the value of the variables by typing:
+Check the values of the variables by typing:
 > stat
 
+Save the variables in a text file and make sure that they are after you are finished the same (your colleagues will appreciate this)
 
 
 
