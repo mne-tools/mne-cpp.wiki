@@ -82,7 +82,7 @@ Open port 4217 & 4218 and add allowed clients by editing /etc/sysconfig/iptables
 -A RH-Firewall-1-INPUT -s ip.of.your.client -m tcp -p tcp --dport 4218 -j ACCEPT
 
 
-### run _mne_rt_server_
+## run _mne_rt_server_
 If all previous steps were successfully processed you are now able to run _mne_rt_server_ - well done :)!
 
 ## Hints:
