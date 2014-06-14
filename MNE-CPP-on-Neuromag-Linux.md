@@ -43,7 +43,7 @@ run:
 After that edit your .bashrc:
 
 
-start ``mne_rt_server``
+Now you are able to run _mne_rt_server_!
 
 ## Firewall Configuration
 
