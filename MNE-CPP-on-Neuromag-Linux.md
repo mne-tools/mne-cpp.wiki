@@ -13,7 +13,7 @@
 It's likely that following error occurs:
 Futex Error (RHEL 5.1 with gcc 4.1.2 compiler)
 
-Replacing the this line in src/corelib/thread/qmutex_linux.cpp
+Replacing following line in src/corelib/thread/qmutex_linux.cpp
 
 ``# include <linux/futex.h>``
 
