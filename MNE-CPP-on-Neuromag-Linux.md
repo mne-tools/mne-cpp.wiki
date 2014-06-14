@@ -23,7 +23,7 @@ with
 > ``# define FUTEX_WAKE 1``
 
 You can ignore further Qt5 build errors. Since only qmake and the most important libraries are needed.
-Finish installation with:
+Finish the installation with:
 
 > make install
 
