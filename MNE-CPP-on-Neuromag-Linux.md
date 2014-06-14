@@ -91,7 +91,7 @@ You can start the acqusition manually with:
 And stopping it again with:
 > STOP
 
-All available commands you'l' find by typing:
+All available commands you'll find by typing:
 > HELP
 
 You can leave the collectors by typing:
