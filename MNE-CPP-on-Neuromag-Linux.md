@@ -1,9 +1,9 @@
 ``Warning: You should know what you are doing and be familiar with the Neuromag system!``
 
 
-#Pre-Requisites
+## Pre-Requisites
 
-## Qt 5
+### Qt 5
 
 > ./configure -no-xcb -no-eglfs -no-directfb -no-linuxfb -no-kms -no-glib -no-gui -no-widgets -no-opengl -no-openssl -opensource -nomake examples -prefix /home/neuromag/RT_MNE_CPP/Qt/Qt5.3.0
   
@@ -28,7 +28,7 @@ Finish the installation with:
 > make install
 
 
-## MNE-CPP
+### MNE-CPP
 
 ### Download MNE-CPP
 
@@ -43,31 +43,31 @@ run:
 ### Edit .bashrc
 After that edit your .bashrc:
 
-#
-# Qt
-#
-export QT_HOME=/home/neuromag/RT_MNE_CPP/Qt/Qt5.3.0
-if [[ $QT_HOME && ${QT_HOME-_} ]]; then
-    PATH=$PATH:$QT_HOME/bin
-    if [[ $LD_LIBRARY_PATH && ${LD_LIBRARY_PATH-_} ]]; then
-	LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$QT_HOME/lib
-    else
-	export LD_LIBRARY_PATH=$QT_HOME/lib
-    fi
-fi
+> #
+> # Qt
+> #
+> export QT_HOME=/home/neuromag/RT_MNE_CPP/Qt/Qt5.3.0
+> if [[ $QT_HOME && ${QT_HOME-_} ]]; then
+>     PATH=$PATH:$QT_HOME/bin
+>     if [[ $LD_LIBRARY_PATH && ${LD_LIBRARY_PATH-_} ]]; then
+> 	LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$QT_HOME/lib
+>     else
+> 	export LD_LIBRARY_PATH=$QT_HOME/lib
+>     fi
+> fi
 
-#
-#  MNE-CPP
-#
-export MNE_CPP=/home/neuromag/RT_MNE_CPP/Git_Repos/mne-cpp
-if [[ $MNE_CPP && ${MNE_CPP-_} ]]; then
-    PATH=$PATH:$MNE_CPP/bin
-    if [[ $LD_LIBRARY_PATH && ${LD_LIBRARY_PATH-_} ]]; then
-	LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$MNE_CPP/lib
-    else
-	export LD_LIBRARY_PATH=$MNE_CPP/lib
-    fi
-fi
+> #
+> #  MNE-CPP
+> #
+> export MNE_CPP=/home/neuromag/RT_MNE_CPP/Git_Repos/mne-cpp
+> if [[ $MNE_CPP && ${MNE_CPP-_} ]]; then
+>     PATH=$PATH:$MNE_CPP/bin
+>     if [[ $LD_LIBRARY_PATH && ${LD_LIBRARY_PATH-_} ]]; then
+> 	LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$MNE_CPP/lib
+>     else
+> 	export LD_LIBRARY_PATH=$MNE_CPP/lib
+>     fi
+> fi
 
 ### Firewall Configuration
 
