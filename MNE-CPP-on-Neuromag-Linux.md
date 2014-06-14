@@ -42,7 +42,7 @@ run:
 > make
 
 ### Edit .bashrc
-After that edit your .bashrc:
+After you compiled mne-cpp succesfully edit your .bashrc to make the shared libraries globally available:
 
 
     #
