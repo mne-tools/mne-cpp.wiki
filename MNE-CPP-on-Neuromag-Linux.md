@@ -60,5 +60,10 @@ Open port 4217 & 4218 and add allowed clients by editing /etc/sysconfig/iptables
 ### run _mne_rt_server_
 If all previous steps were successfully processed you are now able to run _mne_rt_server_ - well done :)!
 
+Hints:
+* You can use telnet to monitor the interaction of _mne_rt_server_ with the neuromag machine:
+Therefor connect to the collectors running on the real-time computers:
+> telnet megacq collector
+
 
 
