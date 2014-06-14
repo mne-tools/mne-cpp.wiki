@@ -43,7 +43,8 @@ run:
 ### Edit .bashrc
 After that edit your .bashrc:
 
-> ``#``
+
+    #
 
 > ``# Qt``
 
