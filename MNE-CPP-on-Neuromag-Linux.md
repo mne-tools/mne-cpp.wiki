@@ -22,9 +22,10 @@ with
 > ``# define FUTEX_WAIT 0``
 > ``# define FUTEX_WAKE 1``
 
-It is no problem when during the Qt5 build error occure. Since only qmake and the most important libraries are needed.
+You can ignore further Qt5 build errors. Since only qmake and the most important libraries are needed.
 Finish installation with:
-make install
+
+> make install
 
 
 ## MNE-CPP
