@@ -7,3 +7,5 @@
 **[3. Install Qt3D](https://github.com/mne-tools/mne-cpp/wiki/3.-Install-Qt3D)**
 
 **[4. Compile mne-cpp](https://github.com/mne-tools/mne-cpp/wiki/4.-Compile-mne-cpp)**
+
+**[5. Post Setup Steps]https://github.com/mne-tools/mne-cpp/wiki/5.-Post-Setup-Steps()**
