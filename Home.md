@@ -8,4 +8,4 @@
 
 **[4. Compile mne-cpp](https://github.com/mne-tools/mne-cpp/wiki/4.-Compile-mne-cpp)**
 
-**[5. Post Setup Steps](https://github.com/mne-tools/mne-cpp/wiki/5.-Post-Setup-Steps)** ([Windows](https://github.com/mne-tools/mne-cpp/wiki/5.-Post-Setup-Steps#windows)/[Linux](https://github.com/mne-tools/mne-cpp/wiki/5.-Post-Setup-Steps#linux)
+**[5. Post Setup Steps](https://github.com/mne-tools/mne-cpp/wiki/5.-Post-Setup-Steps)** ([Windows](https://github.com/mne-tools/mne-cpp/wiki/5.-Post-Setup-Steps#windows)/[Linux](https://github.com/mne-tools/mne-cpp/wiki/5.-Post-Setup-Steps#linux))
