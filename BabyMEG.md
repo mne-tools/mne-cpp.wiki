@@ -6,4 +6,5 @@
 2. Before starting to record fiff file, send "info" command to achieve the latest gain. Chris 9/17/2014
 3. Pressing the update button of the latest gain can cause the system crash. Therefore, I comment it temporarily. Limin 9/29/2014
 4. We need to add the new functions for online display: i) displaying all channels in one screen. All channels might be overlapped; ii) deselect bad channels. Limin 9/29/2014  
+5. Filter the data online (for display purposes only). Filters include High Pass, Low Pass and Notch Filters (60Hz and harmonics). Chiran 9/29/2014
 
