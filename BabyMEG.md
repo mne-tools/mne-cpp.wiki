@@ -11,7 +11,7 @@
 
 1. We need to add the new functions for online display: i) displaying all channels in one screen. All channels might be overlapped; ii) deselect bad channels. Limin 9/29/2014  
 2. Filter the data online (for display purposes only). Filters include High Pass, Low Pass and Notch Filters (60Hz and harmonics). Chiran 9/29/2014
-3. Different scales for plotting the FFT in the noise estimate module. Currently, it only plots only in logarithmic scale. Chiran 09/30/2014
+3. Different scales for plotting the FFT in the noise estimate module. Currently, it plots only in logarithmic scale. Chiran 09/30/2014
 
 
 
