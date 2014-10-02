@@ -21,3 +21,4 @@
 - Issue: MNE_BROWSE_RAW you have to put scale to micro tesla -> you can see things (Reference channel?)
 - Range: multiply with range you get voltage what is given to the data acquisition system
 - Calibration: converts this volt to real world units
+- writing raw adjust to raw files
