@@ -17,5 +17,8 @@
 2. Filter the data online (for display purposes only). Filters include High Pass, Low Pass and Notch Filters (60Hz and harmonics). Chiran 9/29/2014
 3. Different scales for plotting the FFT in the noise estimate module. Currently, it plots only in logarithmic scale. Chiran 09/30/2014
 
-
-
+# Scaling issue
+- scale micro tesla -> you can see things
+- Refrence channel
+- Range: multiply with range you get voltage what is given to the data acquisition system
+- Calibration: converts this volt to real world units
