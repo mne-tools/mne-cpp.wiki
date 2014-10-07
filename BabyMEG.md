@@ -16,6 +16,7 @@
 1. We need to add the new functions for online display: i) displaying all channels in one screen. All channels might be overlapped; ii) deselect bad channels. Limin 9/29/2014  
 2. Filter the data online (for display purposes only). Filters include High Pass, Low Pass and Notch Filters (60Hz and harmonics). Chiran 9/29/2014
 3. Different scales for plotting the FFT in the noise estimate module. Currently, it plots only in logarithmic scale. Chiran 09/30/2014
+4. Display time elapsed since the recording started. Currently it displays time since MNE-X started. Chiran 10/07/2014
 
 ## Scaling issue
 - Issue: MNE_BROWSE_RAW you have to put scale to micro tesla -> you can see things (Reference channel?)
