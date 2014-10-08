@@ -8,7 +8,7 @@
 4. The function for setting project and subject do not work at the moment. Limin 9/30/2014
 5. The Noise Estimate module's FFT gives strange results. The FFT does not show peak at 60 Hz whereas LabVIEW shows peak for the same channels. Chiran 09/30/2014
 6. There is huge delay between acquisition and plotting of data. So for e.g. if we open the door, the change of signals occurs ~14 seconds later. Also consider the fact that we are not using any additional modules. Chiran 09/30/2014 
-7. Toolbox item of "Update Fiff Info" causes the duplicated display screen.  Limin 10/01/2014 
+7. Toolbox item of "Update Fiff Info" causes the duplicated display screen.  Limin 10/01/2014  [Solved when 3.is solved. ]
 
 
 # New requirements
