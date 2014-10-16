@@ -6,7 +6,7 @@
 2. Before starting to record fiff file, send "info" command to achieve the latest gain. Chris 9/17/2014
 3. Pressing the update button of the latest gain can cause the system crash. Therefore, I comment it temporarily. Limin 9/29/2014 [ Status: Solved by Limin 10/08/2014. Solution: Add a new command (infg) to achieve the gain information and set the gain info to fiff header directly.]   
 4. The function for setting project and subject do not work at the moment. Limin 9/30/2014
-5. The Noise Estimate module's FFT gives strange results. The FFT does not show peak at 60 Hz whereas LabVIEW shows peak for the same channels. Chiran 09/30/2014
+5. The Noise Estimate module's FFT gives strange results. The FFT does not show peak at 60 Hz whereas LabVIEW shows peak for the same channels. Chiran 09/30/2014 [Solved by Limin by using hanning window; 10/16/2014]
 6. There is huge delay between acquisition and plotting of data. So for e.g. if we open the door, the change of signals occurs ~14 seconds later. Also consider the fact that we are not using any additional modules. Chiran 09/30/2014 
 7. Toolbox item of "Update Fiff Info" causes the duplicated display screen.  Limin 10/01/2014  [Solved when 3.is solved. ]
 
