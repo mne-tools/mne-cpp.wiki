@@ -2,7 +2,7 @@
 
 # Bug Report
 
-1. You have to start LabView first otherwise MNE-X crashes when stop (MNE-X) is pressed. Limin 9/10/2014 [Status: Solved by Limin 10/20/2014. Add the protection at labview side.]
+1. You have to start LabView first otherwise MNE-X crashes when stop (MNE-X) is pressed. Limin 9/10/2014 [Status: Solved by Limin 10/20/2014. Add a protection.]
 2. Before starting to record fiff file, send "info" command to achieve the latest gain. Chris 9/17/2014 [Status: Solved by Limin 10/10/2014. Add a new command "infg" to replace "info" command at labview side and MNE-X side.]
 3. Pressing the update button of the latest gain can cause the system crash. Therefore, I comment it temporarily. Limin 9/29/2014 [ Status: Solved by Limin 10/08/2014. Solution: Add a new command (infg) to achieve the gain information and set the gain info to fiff header directly.]   
 4. The function for setting project and subject do not work at the moment. Limin 9/30/2014
