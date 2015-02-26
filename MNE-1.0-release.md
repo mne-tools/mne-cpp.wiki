@@ -37,6 +37,6 @@ b. In classes that use QSettings object (MainWindow,RawDelegate,RawModel), set n
 2. Introduce Options dialog to change all RawSettings in order to modify all parameters
 3. Introduce MNEOperator creation dialog to apply each to a desired channel
 4. Sort channels, show specific kind of channel only
-5. Add timeline below main View -> a new QAbstractItem-derived View needs to be introduced, using the same m_pRawModel object and showing the position of m_iCurScrollPosition within m_pRawModel->first()*sfreq and m_pRawModel->last()*sfreq 
+5. ~~Add timeline below main View -> a new QAbstractItem-derived View needs to be introduced, using the same m_pRawModel object and showing the position of m_iCurScrollPosition within m_pRawModel->first()*sfreq and m_pRawModel->last()*sfreq~~
 6. Add capability "apply bad channels" -> replace edited FiffInfo
 7. Save filtered channels in new fiff file
