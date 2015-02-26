@@ -25,10 +25,10 @@ Final Release   | 1st Jun 2014  |       -       |     -
 5. covariance estimation
 
 ### Feature List: views
-1. average view
+1. ~~average view~~
 2. topoplot
 3. plot per sensor
-4. butterfly plot
+4. ~~butterfly plot~~
 
 ### Next Steps (not in prioritized order)
 1. Class RawSettings
