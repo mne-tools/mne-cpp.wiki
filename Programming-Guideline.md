@@ -4,7 +4,7 @@
 | ------------- |----------------------|
 | Namespaces    | MYNAMESPACE          |
 | Classes       | MyClass              |
-| functions     | myFunction           |
+| Functions     | myFunction           |
 | Members       | m_typeMeaningfulName |
 
 
