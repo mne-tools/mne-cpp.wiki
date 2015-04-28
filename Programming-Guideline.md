@@ -1,8 +1,10 @@
 # Coding Style
 
 ## Headers
+Add default header here
 
 ## Source files
+Add default surce here
 
 ## Naming Conventions
 
