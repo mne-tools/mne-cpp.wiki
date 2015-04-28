@@ -17,10 +17,6 @@
 # Coding Style
 
 
-
-# Coding Conventions
-
-
 # Using Doxygen
 
 
@@ -34,4 +30,4 @@
 7. Use the MNE-CPP commit template (see below).
 8. And most importantly: use your brain :)
 
--As used in the Qt project-
+As used in the Qt project
