@@ -10,4 +10,4 @@
 
 **[5. Post Setup Steps](https://github.com/mne-tools/mne-cpp/wiki/5.-Post-Setup-Steps)** ([Windows](https://github.com/mne-tools/mne-cpp/wiki/5.-Post-Setup-Steps#windows)/[Linux](https://github.com/mne-tools/mne-cpp/wiki/5.-Post-Setup-Steps#linux))
 
-**[Programming Guidelines] (https://github.com/mne-tools/mne-cpp/wiki/Programming-Guideline)
+**[Programming Guidelines] (https://github.com/mne-tools/mne-cpp/wiki/Programming-Guideline)**
