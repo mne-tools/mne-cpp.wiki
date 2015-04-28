@@ -24,7 +24,7 @@
 # Using Doxygen
 
 
-# Commit Policiy (as used in the Qt project)
+# Commit Policiy 
 1. If you add new functions/classes ensure everything is documented properly.
 2. All code should follow the Coding Conventions.
 3. Make your new/changed code follow the coding style.
@@ -33,3 +33,5 @@
 6. Write descriptive commit messages. Make them self-contained, so people do not have to research the historical context to make sense of them. 
 7. Use the MNE-CPP commit template (see below).
 8. And most importantly: use your brain :)
+
+-As used in the Qt project-
