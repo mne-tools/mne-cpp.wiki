@@ -22,7 +22,7 @@ Add default surce here
 
 # Using Doxygen
 
-# Commit Policiy 
+# Commit Policy 
 1. If you add new functions/classes ensure everything is documented properly.
 2. All code should follow the Coding Conventions.
 3. Make your new/changed code follow the coding style.
