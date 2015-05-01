@@ -1,7 +1,7 @@
 # Coding Conventions & Style
 
 ## Template Class Headers and Source files
-Please see the TemplateClass header and source files in [mne-cpp/tools/coding_conventions](https://github.com/mne-tools/mne-cpp/tree/master/tools/coding_conventions) for more details.
+Please see the TemplateClass header and source files in [mne-cpp/tools/coding_conventions/Template_Class](https://github.com/mne-tools/mne-cpp/tree/master/tools/coding_conventions/Template_Class) for more details.
 
 ## Naming Conventions
 
@@ -18,7 +18,7 @@ Please see the TemplateClass header and source files in [mne-cpp/tools/coding_co
 - use meaningful variable names
 
 # Using Doxygen
-Please use DoxyGen as shown in the TemplateClass header and source files in [mne-cpp/tools/coding_conventions](https://github.com/mne-tools/mne-cpp/tree/master/tools/coding_conventions) for more details.
+Please use DoxyGen as shown in the TemplateClass header and source files in [mne-cpp/tools/coding_conventions/Template_Class](https://github.com/mne-tools/mne-cpp/tree/master/tools/coding_conventions/Template_Class) for more details.
 
 # Commit Policy 
 1. If you add new functions/classes ensure everything is documented properly.
