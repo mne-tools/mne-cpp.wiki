@@ -1,6 +1,6 @@
 # Coding Conventions & Style
 
-## Template Class Headers and Source file
+## Template Class Headers and Source files
 Please see the TemplateClass header and source files in mne-cpp/tools/coding_conventions for more details.
 
 ## Naming Conventions
