@@ -1,10 +1,7 @@
 # Coding Conventions & Style
 
-## Headers
-Add default header here
-
-## Source files
-Add default surce here
+## Template Class Headers and Source file
+Please see the TemplateClass header and source files in mne-cpp/tools/coding_conventions for more details.
 
 ## Naming Conventions
 
