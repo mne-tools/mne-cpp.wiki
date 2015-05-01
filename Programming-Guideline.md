@@ -18,6 +18,7 @@ Please see the TemplateClass header and source files in mne-cpp/tools/coding_con
 - use meaningful variable names
 
 # Using Doxygen
+Please use DoxyGen as shown in the TemplateClass header and source files in mne-cpp/tools/coding_conventions for more details.
 
 # Commit Policy 
 1. If you add new functions/classes ensure everything is documented properly.
