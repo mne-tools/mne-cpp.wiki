@@ -1,7 +1,7 @@
 # Coding Conventions & Style
 
 ## Template Class Headers and Source files
-Please see the TemplateClass header and source files in [mne-cpp/tools/coding_conventions/Template_Class](https://github.com/mne-tools/mne-cpp/tree/master/tools/coding_conventions/Template_Class) for more details.
+Please see the TemplateClass header and source files in [mne-cpp/tools/coding_conventions/Template_Class](https://github.com/mne-tools/mne-cpp/tree/master/tools/coding_conventions/Template_Class) for more details on coding conventions and style.
 
 ## Naming Conventions
 
