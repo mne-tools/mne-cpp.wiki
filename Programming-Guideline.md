@@ -18,7 +18,7 @@ Please see the TemplateClass header and source files in [mne-cpp/tools/coding_co
 - use meaningful variable names
 
 # Using Doxygen
-Please use DoxyGen as shown in the TemplateClass header and source files in [mne-cpp/tools/coding_conventions/Template_Class](https://github.com/mne-tools/mne-cpp/tree/master/tools/coding_conventions/Template_Class). Don't forget to change the documentation header in the header and source file. It should always include the file's and your name (E-Mail adress). Also add the current date and other needed description.
+Please use DoxyGen as shown in the TemplateClass header and source files in [mne-cpp/tools/coding_conventions/Template_Class](https://github.com/mne-tools/mne-cpp/tree/master/tools/coding_conventions/Template_Class). Don't forget to change the documentation header in the header and source file. It should always include the file's and your name (E-Mail adress). Also add the current date and all other necessary description.
 
 # Commit Policy 
 1. If you add new functions/classes ensure everything is documented properly.
