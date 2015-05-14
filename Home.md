@@ -6,10 +6,10 @@
 
 **[3. Install Qt3D](https://github.com/mne-tools/mne-cpp/wiki/3.-Install-Qt3D)**
 
-**[4. Compile mne-cpp](https://github.com/mne-tools/mne-cpp/wiki/4.-Compile-mne-cpp)**
+**[4. Compile MNE CPP](https://github.com/mne-tools/mne-cpp/wiki/4.-Compile-mne-cpp)**
 
 **[5. Post Setup Steps](https://github.com/mne-tools/mne-cpp/wiki/5.-Post-Setup-Steps)** ([Windows](https://github.com/mne-tools/mne-cpp/wiki/5.-Post-Setup-Steps#windows)/[Linux](https://github.com/mne-tools/mne-cpp/wiki/5.-Post-Setup-Steps#linux))
 
-**[Improving MNE-CPP] (https://github.com/mne-tools/mne-cpp/wiki/Improving-MNE-CPP)**
+**[Improving MNE CPP] (https://github.com/mne-tools/mne-cpp/wiki/Improving-MNE-CPP)**
 
 **[Programming Guidelines] (https://github.com/mne-tools/mne-cpp/wiki/Programming-Guideline)**
