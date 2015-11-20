@@ -9,8 +9,8 @@ Please see the TemplateClass header and source files in [mne-cpp/tools/coding_co
 | ------------- |----------------------|
 | Namespaces    | MYNAMESPACE          |
 | Classes       | MyClass              |
-| Functions     | myFunction           |
-| Members       | m_typeMeaningfulName |
+| Member Functions     | myFunction           |
+| Member variables       | m_typeMeaningfulName |
 
 ## Readability & Understandability
 
