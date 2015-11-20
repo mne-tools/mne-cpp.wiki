@@ -9,7 +9,7 @@ Please see the TemplateClass header and source files in [mne-cpp/tools/coding_co
 | ------------- |----------------------|
 | Namespaces    | MYNAMESPACE          |
 | Classes       | MyClass              |
-| Member Functions     | myFunction           |
+| Member functions     | myFunction           |
 | Member variables       | m_typeMeaningfulName |
 
 ## Readability & Understandability
