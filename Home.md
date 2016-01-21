@@ -1,15 +1,6 @@
-### Content
+Please find all project related information on our website: www.mne-cpp.org
+***
 
-**[1. Install/Build Qt5](https://github.com/mne-tools/mne-cpp/wiki/1.-Install-or-Build-Qt5)** ([Windows](https://github.com/mne-tools/mne-cpp/wiki/1.-Install-or-Build-Qt5#windows)/[Linux](https://github.com/mne-tools/mne-cpp/wiki/1.-Install-or-Build-Qt5#linux)/[Mac OS X](https://github.com/mne-tools/mne-cpp/wiki/1.-Install-or-Build-Qt5#mac-os-x))
+For information on how to get started, develop and contribute to MNE-CPP please visit our [Wiki](http://wiki.mne-cpp.org/index.php/Main_Page). Here are some useful quick links to get you started. 
 
-**[2. Install Qt Creator](https://github.com/mne-tools/mne-cpp/wiki/2.-Install-Qt-Creator)** ([Windows](https://github.com/mne-tools/mne-cpp/wiki/2.-Install-Qt-Creator#windows)/[Linux](https://github.com/mne-tools/mne-cpp/wiki/2.-Install-Qt-Creator#linux)/[Mac OS X](https://github.com/mne-tools/mne-cpp/wiki/2.-Install-Qt-Creator#mac-os-x))
-
-**[3. Install Qt3D](https://github.com/mne-tools/mne-cpp/wiki/3.-Install-Qt3D)**
-
-**[4. Compile MNE CPP](https://github.com/mne-tools/mne-cpp/wiki/4.-Compile-mne-cpp)**
-
-**[5. Post Setup Steps](https://github.com/mne-tools/mne-cpp/wiki/5.-Post-Setup-Steps)** ([Windows](https://github.com/mne-tools/mne-cpp/wiki/5.-Post-Setup-Steps#windows)/[Linux](https://github.com/mne-tools/mne-cpp/wiki/5.-Post-Setup-Steps#linux))
-
-**[Improving MNE CPP] (https://github.com/mne-tools/mne-cpp/wiki/Improving-MNE-CPP)**
-
-**[Programming Guidelines] (https://github.com/mne-tools/mne-cpp/wiki/Programming-Guideline)**
+* [The build guide](http://wiki.mne-cpp.org/index.php/Step_by_Step_Setup_Guide) - This guide will show you how to setup and compile MNE-CPP.
