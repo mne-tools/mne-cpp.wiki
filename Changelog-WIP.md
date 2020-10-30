@@ -8,6 +8,7 @@
 MNE Analyze
  * Moved View3D controls to settings view
  * New event and struct for sending settings
+ * Fix GUI spacing in averaging plugin
 
 MNE Scan
  * Remove no longer needed applications/mne_analyze/libs/anShared/Interfaces/IStandardView.h
