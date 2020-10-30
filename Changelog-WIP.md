@@ -15,6 +15,23 @@ MNE Scan
  * Remove no longer needed applications/mne_analyze/libs/anShared/Management/analyzesettings.cpp
  * Rename interfaces to abstract classes, since they are described better as abstract classes
 
+### Continuous Integration 
+
+ * Cleanup qmake files for transition to cmake (Qt6 only supports cmake)
+ * Move deployment to CI
+
+### Documentation
+
+ * Update resource and dependency documentation
+
+### Other
+
+ * Make building without app bundles on macOS the default (can be reverted by using the new flag withAppBundles)
+ * Fix Wasm problems introduced by PR #713 (View3D controls in control manager plugin)
+ * Cleanup mne-cpp.pri file
+ * Move resources folder back to bin folder to reduce complexity in the qmake/cmake files
+ * Add @executable_path to rpath setup when building for macOS. (can start the executable from the explorer)
+
 ## Version 0.1.7 - 2020/10/26
 
 ### Applications
