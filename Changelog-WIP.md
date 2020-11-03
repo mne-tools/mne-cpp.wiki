@@ -23,6 +23,9 @@ MNE Scan
 ### Documentation
 
  * Update resource and dependency documentation
+ * Update settings plugin documentation to include 3D controls
+ * Renamed website section Install to Download
+ * Website section Contribute is now a subsection of Develop
 
 ### Other
 
