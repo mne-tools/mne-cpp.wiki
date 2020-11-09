@@ -19,13 +19,23 @@ MNE Scan
 
  * Cleanup qmake files for transition to cmake (Qt6 only supports cmake)
  * Move deployment to CI
+ * Outsource deployment commands to scripts
+ * Update ubuntu runners
+ * Update dropbox links
+ * Update mne-cpp-test-data submodule to newest commit
+ * Create new static deployment scripts
+ * Use linuxdeployqt for linux static builds as well
+ * Fix mnecpp library copying on macos.
+ * Fix mkdir in windows workflow.
 
 ### Documentation
 
  * Update resource and dependency documentation
  * Update settings plugin documentation to include 3D controls
+ * Update deployment documentation
  * Renamed website section Install to Download
  * Website section Contribute is now a subsection of Develop
+ * Link download links on our website to always point to dynamic versions
 
 ### Other
 
