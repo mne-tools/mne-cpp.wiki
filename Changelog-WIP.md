@@ -21,6 +21,7 @@ MNE Scan
  * Comment out set_current_comp function in noise plugin since this lead to multiple calls and errors when bit wise shifting the coil type.
  * Add error catching when channels are empty in HPIFit's fitHPI function
  * Update dummy toolbox pro and source/header files
+ * Bump up BrainFlow version
 
 MNE RtServer
  * Add file command line argument
