@@ -39,6 +39,7 @@ MNE RtServer
  * Fix mkdir in windows workflow.
  * Add testci workflow script which allows convenient CI testing without actually creating a GH PR
  * Fix setting PATH variable via the now deprecated add-path in GH Actions scripts
+ * Remove hub install action in release.yml since HUB CLI is already a part of all runners.
 
 ### Documentation
 
