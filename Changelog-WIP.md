@@ -14,6 +14,16 @@ MNE Scan
  * Remove no longer needed applications/mne_analyze/libs/anShared/Interfaces/IStandardView.h
  * Remove no longer needed applications/mne_analyze/libs/anShared/Management/analyzesettings.cpp
  * Rename interfaces to abstract classes, since they are described better as abstract classes
+ * Improve Babymeg plugin to feature connection GUI elements. Also fix some bugs which led to crashing when 
+   connecting to the acquisition boards.
+ * Update include path of ui_ files
+ * Rename data function in measurement classes to measurementData() since QSharedPointer already has a data() function.
+ * Comment out set_current_comp function in noise plugin since this lead to multiple calls and errors when bit wise shifting the coil type.
+ * Add error catching when channels are empty in HPIFit's fitHPI function
+ * Update dummy toolbox pro and source/header files
+
+MNE RTSERVER
+ * Add file command line argument
 
 ### Continuous Integration 
 
@@ -27,6 +37,8 @@ MNE Scan
  * Use linuxdeployqt for linux static builds as well
  * Fix mnecpp library copying on macos.
  * Fix mkdir in windows workflow.
+ * Add testci workflow script which allows convenient CI testing without actually creating a GH PR
+ * Fix setting PATH variable via the now deprecated add-path in GH Actions scripts
 
 ### Documentation
 
