@@ -22,7 +22,7 @@ MNE Scan
  * Add error catching when channels are empty in HPIFit's fitHPI function
  * Update dummy toolbox pro and source/header files
 
-MNE RTSERVER
+MNE RtServer
  * Add file command line argument
 
 ### Continuous Integration 
