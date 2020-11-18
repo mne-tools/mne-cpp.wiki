@@ -22,6 +22,7 @@ MNE Scan
  * Add error catching when channels are empty in HPIFit's fitHPI function
  * Update dummy toolbox pro and source/header files
  * Bump up BrainFlow version
+ * Make clustering in the MNE Scan forward solution plugin the default
 
 MNE RtServer
  * Add file command line argument
@@ -57,6 +58,7 @@ MNE RtServer
  * Renamed website section Install to Download
  * Website section Contribute is now a subsection of Develop
  * Link download links on our website to always point to dynamic versions
+ * Update documentation for the real-time source localization pipeline
 
 ### Other
 
