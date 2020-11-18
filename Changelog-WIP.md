@@ -26,6 +26,13 @@ MNE Scan
 MNE RtServer
  * Add file command line argument
 
+### API librariers
+
+## Disp3D
+ * Fix fiducial coloring problem in Disp3D
+ * Change fiducial colors to match the ones of mne-python
+ * Add remove option to context menu (right click) in the Control3DView. Subsequently, the 3D data is removed from the 3D data model and view
+
 ### Continuous Integration 
 
  * Cleanup qmake files for transition to cmake (Qt6 only supports cmake)
