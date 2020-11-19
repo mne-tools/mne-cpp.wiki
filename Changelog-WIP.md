@@ -1,7 +1,9 @@
 
 # Changelog
 
-## Version 0.1.8 - tba
+## Version 0.1.9 - tba
+
+## Version 0.1.8 - 2020/11/19
 
 ### Applications
 
