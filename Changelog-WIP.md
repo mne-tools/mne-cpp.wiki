@@ -9,6 +9,11 @@ MNE Analyze
  * Moved View3D controls to settings view
  * New event and struct for sending settings
  * Fix GUI spacing in averaging plugin
+ * New Dipole Fit plugin for MNE Analyze
+ * Loading new files: *trans.fif, *cov-fif
+ * New data models for dipole fit, mri transform, noise
+ * Website documentation for new plugin
+ * loading *ave.fif without raw file parent
 
 MNE Scan
  * Remove no longer needed applications/mne_analyze/libs/anShared/Interfaces/IStandardView.h
@@ -33,6 +38,9 @@ MNE RtServer
  * Fix fiducial coloring problem in Disp3D
  * Change fiducial colors to match the ones of mne-python
  * Add remove option to context menu (right click) in the Control3DView. Subsequently, the 3D data is removed from the 3D data model and view
+
+##Disp
+ * New Dipole Fit View.
 
 ### Continuous Integration 
 
