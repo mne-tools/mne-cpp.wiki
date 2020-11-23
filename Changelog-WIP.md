@@ -3,6 +3,11 @@
 
 ## Version 0.1.9 - tba
 
+### Continuous Integration 
+
+ * Update CI to use Qt 5.15.2, which solves a problem with Qt3D on MacOS
+ * Remove setting the noOpenGLWidget flag when Qt version is > 5.15.0 to fix signal plotting in macOs
+
 ## Version 0.1.8 - 2020/11/19
 
 ### Applications
