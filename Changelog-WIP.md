@@ -3,6 +3,13 @@
 
 ## Version 0.1.9 - tba
 
+### API librariers
+
+## Disp3D
+
+ * Fix applying the same rotation animation on the parent and children of a Renderable3DEntity.
+ * Make use of parallel animation starting via QParallelAnimationGroup
+
 ### Continuous Integration 
 
  * Update CI to use Qt 5.15.2, which solves a problem with Qt3D on MacOS
@@ -12,6 +19,7 @@
 
  * fixed some layout issues in the changelog
  * fixed website page links with wrong path
+ * Docu fixes in Renderable3DEntity
 
 ## Version 0.1.8 - 2020/11/19
 
