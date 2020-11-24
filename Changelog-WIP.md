@@ -8,6 +8,11 @@
  * Update CI to use Qt 5.15.2, which solves a problem with Qt3D on MacOS
  * Remove setting the noOpenGLWidget flag when Qt version is > 5.15.0 to fix signal plotting in macOs
 
+### Documentation
+
+ * fixes some layout issues in the changelog
+ * fix website page links with wrong path
+
 ## Version 0.1.8 - 2020/11/19
 
 ### Applications
