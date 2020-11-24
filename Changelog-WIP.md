@@ -10,8 +10,8 @@
 
 ### Documentation
 
- * fixes some layout issues in the changelog
- * fix website page links with wrong path
+ * fixed some layout issues in the changelog
+ * fixed website page links with wrong path
 
 ## Version 0.1.8 - 2020/11/19
 
