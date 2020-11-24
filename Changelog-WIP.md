@@ -5,8 +5,7 @@
 
 ### API librariers
 
-## Disp3D
-
+Disp3D
  * Fix applying the same rotation animation on the parent and children of a Renderable3DEntity.
  * Make use of parallel animation starting via QParallelAnimationGroup
 
