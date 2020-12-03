@@ -22,6 +22,7 @@ Disp3D
  * fixed website page links with wrong path
  * Docu fixes in Renderable3DEntity
  * Add CI testing documentation to contribution guide
+ * Update eegosports docu
 
 ## Version 0.1.8 - 2020/11/19
 
