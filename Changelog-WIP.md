@@ -3,7 +3,19 @@
 
 ## Version 0.1.9 - tba
 
+### Applications
+
+MNE Analyze 
+ * Handle removal and deletion of child item models.
+ * Add event for model removal
+ * Changed event documetation format
+ * Gave AnalyzeData a communicator to send events
+ * Implemented clearing of views in plugins that use models
+
 ### API librariers
+
+Disp
+ * Added clearView() function to AbstractView
 
 Disp3D
  * Fix applying the same rotation animation on the parent and children of a Renderable3DEntity.
@@ -23,6 +35,7 @@ Disp3D
  * Docu fixes in Renderable3DEntity
  * Add CI testing documentation to contribution guide
  * Update eegosports docu
+ * Include more about event system and using event system when creating plugin
 
 ## Version 0.1.8 - 2020/11/19
 
