@@ -27,7 +27,6 @@ Disp3D
  * Remove setting the noOpenGLWidget flag when Qt version is > 5.15.0 to fix signal plotting in macOs
  * Add scripts (/tools/testing) and outsource calling of tests from CI so devs can run tests locally more easily.
 
-
 ### Documentation
 
  * fixed some layout issues in the changelog
