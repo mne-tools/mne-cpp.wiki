@@ -6,7 +6,7 @@
 ### Applications
 
 MNE Analyze 
- * Handle removal and deletion of child item models.
+ * Handle removal and deletion of child item models
  * Add event for model removal
  * Changed event documetation format
  * Gave AnalyzeData a communicator to send events
