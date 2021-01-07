@@ -12,6 +12,11 @@ MNE Analyze
  * Gave AnalyzeData a communicator to send events
  * Implemented clearing of views in plugins that use models
 
+MNE Anonymize
+ * Fix bug when anonymizing dates
+ * Update date command line option
+ * Fix link to documentation web page
+
 ### API librariers
 
 Disp
