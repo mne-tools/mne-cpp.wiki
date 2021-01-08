@@ -31,6 +31,7 @@ Disp3D
  * Update CI to use Qt 5.15.2, which solves a problem with Qt3D on MacOS
  * Remove setting the noOpenGLWidget flag when Qt version is > 5.15.0 to fix signal plotting in macOs
  * Add scripts (/tools/testing) and outsource calling of tests from CI so devs can run tests locally more easily.
+ * Make test_win powershell script callable from anywhere
 
 ### Documentation
 
