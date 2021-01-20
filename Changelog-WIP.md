@@ -41,6 +41,7 @@ Disp3D
  * Add CI testing documentation to contribution guide
  * Update eegosports docu
  * Include more about event system and using event system when creating plugin
+ * Update E-Mail addresses in the contact page 
 
 ## Version 0.1.8 - 2020/11/19
 
