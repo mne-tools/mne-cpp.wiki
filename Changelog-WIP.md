@@ -8,7 +8,7 @@
 MNE Analyze 
  * Handle removal and deletion of child item models
  * Add event for model removal
- * Changed event documetation format
+ * Changed event documentation format
  * Gave AnalyzeData a communicator to send events
  * Implemented clearing of views in plugins that use models
 
@@ -21,10 +21,16 @@ MNE Anonymize
 
 Disp
  * Added clearView() function to AbstractView
+ * Change default loaded values for ScalingView and FiffRawViewSettings
+ * Made FilterSettingsView and FilterDesignView reflect filter parameter changes made in each other
+ * Fix updating filter parameters in FilterDesignView after loading filter from file
 
 Disp3D
  * Fix applying the same rotation animation on the parent and children of a Renderable3DEntity.
  * Make use of parallel animation starting via QParallelAnimationGroup
+
+RtProcessing
+ * Changed enums in FilterKernel to static class members of new FilterParameter class and replaced static functions
 
 ### Continuous Integration 
 
