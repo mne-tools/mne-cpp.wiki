@@ -11,6 +11,8 @@ MNE Analyze
  * Changed event documentation format
  * Gave AnalyzeData a communicator to send events
  * Implemented clearing of views in plugins that use models
+ * Data Loader now saves last folder data was loaded from.
+ * Code cleanup to fix some compiler warnings and memory leaks
 
 MNE Anonymize
  * Fix bug when anonymizing dates
@@ -24,6 +26,8 @@ Disp
  * Change default loaded values for ScalingView and FiffRawViewSettings
  * Made FilterSettingsView and FilterDesignView reflect filter parameter changes made in each other
  * Fix updating filter parameters in FilterDesignView after loading filter from file
+ * Update scaling of FilterDesignView plotting and removed scroll bars.
+ * Made updateFilterPlot public in FilterDesignView
 
 Disp3D
  * Fix applying the same rotation animation on the parent and children of a Renderable3DEntity.
