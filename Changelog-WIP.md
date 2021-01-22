@@ -28,6 +28,7 @@ Disp
  * Fix updating filter parameters in FilterDesignView after loading filter from file
  * Update scaling of FilterDesignView plotting and removed scroll bars.
  * Made updateFilterPlot public in FilterDesignView
+ * Text color in the FilterPlotScene class is now dependant on the FilterDesignView colors, dependent on the Qt stylesheet
 
 Disp3D
  * Fix applying the same rotation animation on the parent and children of a Renderable3DEntity.
