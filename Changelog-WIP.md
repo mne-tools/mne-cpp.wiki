@@ -33,6 +33,7 @@ Disp
 Disp3D
  * Fix applying the same rotation animation on the parent and children of a Renderable3DEntity.
  * Make use of parallel animation starting via QParallelAnimationGroup
+ * Orbit camera instead of rotating objects in 3D view
 
 RtProcessing
  * Changed enums in FilterKernel to static class members of new FilterParameter class and replaced static functions
