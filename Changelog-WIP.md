@@ -18,6 +18,7 @@ MNE Anonymize
  * Fix bug when anonymizing dates
  * Update date command line option
  * Fix link to documentation web page
+ * Use QDate instead of QDateTime when referring to birthday date
 
 ### API librariers
 
