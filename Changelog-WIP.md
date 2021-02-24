@@ -20,6 +20,9 @@ MNE Anonymize
  * Fix link to documentation web page
  * Use QDate instead of QDateTime when referring to birthday date
 
+MNE Scan
+* Change saving to file to account for calibration values when saving data
+
 EDF-To-Fiff Converter
 * Added edf to fiff converter command line application
 
