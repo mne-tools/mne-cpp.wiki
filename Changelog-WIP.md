@@ -19,6 +19,7 @@ MNE Anonymize
  * Update date command line option
  * Fix link to documentation web page
  * Use QDate instead of QDateTime when referring to birthday date
+ * add console to CONFIG in pro file
 
 MNE Scan
 * Change saving to file to account for calibration values when saving data
