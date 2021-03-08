@@ -1,11 +1,13 @@
-
 # Changelog
 
-## Version 0.1.9 - tba
+## Version 0.1.10 - TBA
+
+
+## Version 0.1.9 - 2021/03/02
 
 ### Applications
 
-MNE Analyze 
+MNE Analyze
  * Handle removal and deletion of child item models
  * Add event for model removal
  * Changed event documentation format
@@ -13,6 +15,7 @@ MNE Analyze
  * Implemented clearing of views in plugins that use models
  * Data Loader now saves last folder data was loaded from.
  * Code cleanup to fix some compiler warnings and memory leaks
+ * Show file and filter info in signal viewer.
 
 MNE Anonymize
  * Fix bug when anonymizing dates
@@ -46,7 +49,7 @@ Disp3D
 RtProcessing
  * Changed enums in FilterKernel to static class members of new FilterParameter class and replaced static functions
 
-### Continuous Integration 
+### Continuous Integration
 
  * Update CI to use Qt 5.15.2, which solves a problem with Qt3D on MacOS
  * Remove setting the noOpenGLWidget flag when Qt version is > 5.15.0 to fix signal plotting in macOs
@@ -61,8 +64,18 @@ RtProcessing
  * Add CI testing documentation to contribution guide
  * Update eegosports docu
  * Include more about event system and using event system when creating plugin
- * Update E-Mail addresses in the contact page 
+ * Update E-Mail addresses in the contact page
  * Reorganize and restructure webpage
+
+ ### Authors
+
+ People who contributed to this release (preceded by number of commits):
+
+(89) Juan GPC,
+(49) Gabriel Motta,
+(22) Simon Heinke,
+(17) Lorenz Esch,
+(10) Alex Rockhill
 
 ## Version 0.1.8 - 2020/11/19
 
@@ -82,7 +95,7 @@ MNE Scan
  * Remove no longer needed applications/mne_analyze/libs/anShared/Interfaces/IStandardView.h
  * Remove no longer needed applications/mne_analyze/libs/anShared/Management/analyzesettings.cpp
  * Rename interfaces to abstract classes, since they are described better as abstract classes
- * Improve Babymeg plugin to feature connection GUI elements. Also fix some bugs which led to crashing when 
+ * Improve Babymeg plugin to feature connection GUI elements. Also fix some bugs which led to crashing when
    connecting to the acquisition boards.
  * Update include path of ui_ files
  * Rename data function in measurement classes to measurementData() since QSharedPointer already has a data() function.
@@ -97,15 +110,15 @@ MNE RtServer
 
 ### API librariers
 
-## Disp3D
+Disp3D
  * Fix fiducial coloring problem in Disp3D
  * Change fiducial colors to match the ones of mne-python
  * Add remove option to context menu (right click) in the Control3DView. Subsequently, the 3D data is removed from the 3D data model and view
 
-## Disp
+Disp
  * New Dipole Fit View.
 
-### Continuous Integration 
+### Continuous Integration
 
  * Cleanup qmake files for transition to cmake (Qt6 only supports cmake)
  * Move deployment to CI
@@ -139,6 +152,14 @@ MNE RtServer
  * Cleanup mne-cpp.pri file
  * Move resources folder back to bin folder to reduce complexity in the qmake/cmake files
  * Add @executable_path to rpath setup when building for macOS. (can start the executable from the explorer)
+
+### Authors
+
+People who contributed to this release (preceded by number of commits):
+
+(52) Lorenz Esch,
+(48) Gabriel Motta,
+(1) Andrey Parfenov
 
 ## Version 0.1.7 - 2020/10/26
 
@@ -224,7 +245,6 @@ People who contributed to this release (preceded by number of commits):
 (2) Johannes Vorwerk,
 (1) Andrey Parfenov
 
-
 ## Version 0.1.6 - 2020/08/21
 
 ### Applications
@@ -262,7 +282,7 @@ Utils
  * Add documentation for plugin creation in MNE Analyze
  * Restructure static and dynamic build guides
  * Rename .md page files to better indicate what subject they belong to
- * Rename Learn pages for MNE Scan, MNE Analyze and MNE Anonymize
+ * Rename documentation pages for MNE Scan, MNE Analyze and MNE Anonymize
  * Rename MNE Lib to library API
  * Improve DoxyGen docu by making use of namespaces for MNE-C types
  * Improve documentation for MNE Scan eeg amplifiers and fix some typos
@@ -292,10 +312,10 @@ MNE Analyze
  * FiffRawView now inherits from AbstractView.
  * Window size and number of channels preserved while resizing window.
  * Fix data plotting when scrolling to the left (raw and filtering). Fixed a problem where the current fiff curser of the beginning data block was substracted by the filter delay even if filtering was disabled.
- * Remove filterAllData function and replace usage by reloadAllData, which leads to an performance improvement.
- * Rename updateDisplayData to reloadAllData.
+ * Remove filterAllData function and replace usage by reloadAllData, which leads to an performance improvement.
+ * Rename updateDisplayData to reloadAllData.
  * Comment out some qInfo outputs.
- * Rename getWindowSizeBlocks to getTotalBlockCount in FiffRawViewModel.
+ * Rename getWindowSizeBlocks to getTotalBlockCount in FiffRawViewModel.
  * Disable downsampling when plotting since it introduced aliasing effects. Performance is not affected by this change.
 
 ### API Libraries
@@ -335,7 +355,7 @@ MNE Analyze
 * Add support to delete loaded files from the data manager.
 * Speed up data browsing by decreasing the pre loading buffer size to two blocks.
 * Fix vertically overlapping signal plotting.
-* Move AnalyzeDataModel to anshared/model folder.
+* Move AnalyzeDataModel to anshared/model folder.
 * Annotations have been renamed to Events.
 * Added Event Group functionality and struct.
 * Event Groups can be renamed or have their color changed through right click context menu.
@@ -360,7 +380,7 @@ MNE Anonymize
 Utils
 * Move filter methods/classes to the RtProcessing library.
 * Move DetectTrigger class to the RtProcessing library.
-* Refactor baseline correction input from QPair<QVariant,QVariant> to QPair<float,float>.
+* Refactor baseline correction input from QPair<QVariant,QVariant> to QPair<float,float>.
 
 RtProcessing
 * Refactor header guards of all RtProcessing classes.
@@ -369,7 +389,7 @@ RtProcessing
 * Improve automatic slicing of data when filtering.
 * Separate continous and one time overlap add filtering methods. Make some functions global RTPROCESSINGLIB namespace functions and was therefore removed.
 * Remove processing of multiple filters at once. This feature was never really implemented.
-* Rename RtAve to RtAveraging.
+* Rename RtAve to RtAveraging.
 * Add new averaging functions.
 * Implement convenience function in DetectTrigger to transform between detect trigger QMaps and MNE event matrices.
 * Move detect trigger functions to global RTPROCESSINGLIB namespace.
@@ -378,7 +398,7 @@ Disp
 * Refactor plotting of the filter's frequency response in the FilterPlotScene class.
 * Fix saving/loading from FilterDesignView, FilterSettingsView and FiffRawView.
 * Changed signal view control widget scaling to allow for window sizes.
-* Remove filtering from EvokedSetModel in disp library. Filtering on short data lengths such as most epochs is difficult because of the edge effects. Filtering for epochs/evoked responses should happen before with appropriate filter lengths which is now supported by the RTPROCESSINGLIB::computeFilteredAverage() function.
+* Remove filtering from EvokedSetModel in disp library. Filtering on short data lengths such as most epochs is difficult because of the edge effects. Filtering for epochs/evoked responses should happen before with appropriate filter lengths which is now supported by the RTPROCESSINGLIB::computeFilteredAverage() function.
 * Improve the ScalingView with new default scaling values and convenience functions to retrieve the scale value for a given scale map and channel kind/unit. Make use of the new functions throughout MNE-CPP libraries and applications.
 
 ### Documentation
