@@ -2,6 +2,21 @@
 
 ## Version 0.1.10 - TBA
 
+### Applications
+
+MNE Analyze
+ * Use explicit copy elision in avergaing pluign clone() function.
+ * Moved file info to bottom of signal viewer, fixed formatting of window title 
+
+### API librariers
+
+Disp
+ * New ScaleControl class - linking box and slider more efficiently, non-liner scaling.
+ * Add functionality to link GRAD and MAG scaling. 
+
+### Continuous Integration
+
+ * Added signle cross platform deploy and packaging script for static and dynamic builds
 
 ## Version 0.1.9 - 2021/03/02
 
