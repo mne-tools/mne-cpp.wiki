@@ -6,10 +6,11 @@
 
 MNE Analyze
  * Use explicit copy elision in avergaing pluign clone() function.
- * Moved file info to bottom of signal viewer, fixed formatting of window title 
+ * Moved file info to bottom of signal viewer, fixed formatting of window title.
 
 MNE Anonymize
  * Fixing some minor mistakes on the messages in verbose mode.
+ * Added version and build date to the report.
 
 ### API librariers
 
