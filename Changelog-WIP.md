@@ -11,7 +11,7 @@ MNE Analyze
  * Add option for building with no plugins (noMneAnalyzePlugins).
  * Update events plugin to use event library. Add color coding to events. Add multi group selection.
  * Cursor added to signal viewer to mark events.
- * Add ability to load a real-time session from MNE Analyze.
+ * Add ability to load a real-time session from MNE Scan.
 
 MNE Scan
  * Update Filter plugin name.
