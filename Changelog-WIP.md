@@ -49,7 +49,7 @@ Fiff
  * Fix uploading builds to Coverity scan.
 
 ### Documentation
- * Made function documentation syntax more uniform
+ * Made doxygen function documentation syntax more uniform
 
 ## Version 0.1.9 - 2021/03/02
 
