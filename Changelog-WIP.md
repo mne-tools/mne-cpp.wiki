@@ -10,7 +10,8 @@ MNE Analyze
  * Add syntactic sugar to Event system to allow access to singleton without getting pointer to object.
  * Add option for building with no plugins (noMneAnalyzePlugins).
  * Update events plugin to use event library. Add color coding to events. Add multi group selection.
- * Cursor added to signal viewer to mark events
+ * Cursor added to signal viewer to mark events.
+ * Add ability to load a real-time session from MNE Analyze.
 
 MNE Scan
  * Update Filter plugin name.
