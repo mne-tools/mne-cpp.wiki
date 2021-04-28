@@ -5,22 +5,51 @@
 ### Applications
 
 MNE Analyze
- * Use explicit copy elision in avergaing pluign clone() function.
+ * Use explicit copy elision in averaging plugin clone() function.
  * Moved file info to bottom of signal viewer, fixed formatting of window title.
+ * Add syntactic sugar to Event system to allow access to singleton without getting pointer to object.
+ * Add option for building with no plugins (noMneAnalyzePlugins).
+ * Update events plugin to use event library. Add color coding to events. Add multi group selection.
+ * Cursor added to signal viewer to mark events
+
+MNE Scan
+ * Update Filter plugin name.
+ * Fix FtBuffer signal/slots.
+ * Add option for building with no plugins (noMneScanPlugins).
+ * Adding/viewing events in streaming data.
+ * WriteToFile updated to also save to shared folder to be read pseudo-realtime by MNE Analyze.
 
 MNE Anonymize
  * Fixing some minor mistakes on the messages in verbose mode.
  * Added version and build date to the report.
 
-### API librariers
+MNE RtServer
+ * Add option for building with no plugins(noMneRtServerPlugins).
+
+### API libraries
 
 Disp
  * New ScaleControl class - linking box and slider more efficiently, non-liner scaling.
- * Add functionality to link GRAD and MAG scaling. 
+ * Add functionality to link GRAD and MAG scaling.
+ * Made RtFiffRawView + model hold and display events using event library.
+ * Update how plot is painted in RtFiffRawView
+
+Event
+ * New event library
+ * New classes - Event, EventGroup, EventManager, SharedMemoryManager.
+ * Handles storing and sorting events.
+ * Ability to share event data across applications.
+
+Fiff
+ * Added FiffFileSharer to coordinate sharing of files for online/offline combination
 
 ### Continuous Integration
 
- * Added signle cross platform deploy and packaging script for static and dynamic builds
+ * Added single cross platform deploy and packaging script for static and dynamic builds
+ * Fix uploading builds to Coverity scan.
+
+### Documentation
+ * Made function documentation syntax more uniform
 
 ## Version 0.1.9 - 2021/03/02
 
