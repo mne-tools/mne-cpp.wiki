@@ -11,7 +11,9 @@ GitHub Release.
 1. All tasks in `doc/dev-notes/vX.Y.Z-requirements.md` are DONE or
    explicitly deferred.
 2. `staging.yml` is green on the latest `staging` commit (all 22 jobs).
-3. Versioned files are bumped to `X.Y.Z`:
+3. Versioned files are bumped to `X.Y.Z` in one commit:
+   - [`src/CMakeLists.txt`](https://github.com/mne-tools/mne-cpp/blob/main/src/CMakeLists.txt) — `MNE_CPP_VERSION_MAJOR/MINOR/PATCH`
+   - [`doc/Doxyfile`](https://github.com/mne-tools/mne-cpp/blob/main/doc/Doxyfile) and `doc/Doxyfile.internal` — `PROJECT_NUMBER`
    - [`CITATION.cff`](https://github.com/mne-tools/mne-cpp/blob/main/CITATION.cff) — `version:` and `date-released:`
    - [`README.md`](https://github.com/mne-tools/mne-cpp/blob/main/README.md) — version badge
    - [`CHANGELOG.md`](https://github.com/mne-tools/mne-cpp/blob/main/CHANGELOG.md) — new section with highlights
@@ -21,17 +23,41 @@ GitHub Release.
 
 ## Cut the release
 
+1. Run **Release Candidate** (`release-candidate.yml`, *Run workflow* on
+   `staging`). It is GO only when the Staging run of that commit is green,
+   `tools/release/preflight.py` passes, every dashboard criterion is met
+   (`generate_quality_report.py --gates`), the signing credentials are set and
+   the evidence bundle verifies. Approve the `release` environment; the bundle
+   stays attached to the run for 90 days.
+2. Release exactly the approved commit `<SHA>`; `main.yml` refuses a tag whose
+   commit has no successful candidate run:
+
 ```bash
-# 1. Fast-forward main to staging
+python3 tools/release/preflight.py --commit <SHA> --remote origin
 git checkout main
 git pull --ff-only origin main
-git merge --ff-only staging
+git merge --ff-only <SHA>
 git push origin main
-
-# 2. Tag (annotated)
-git tag -a vX.Y.Z -m "Release vX.Y.Z — <codename>"
+git tag -a vX.Y.Z -m "Release vX.Y.Z — <codename>" <SHA>
 git push origin vX.Y.Z
 ```
+
+## Rerun and recovery
+
+Every release step can be rerun: assets are uploaded with `--clobber`, the
+evidence job rewrites `SHA256SUMS`, `release-evidence.json` and its section of
+the release notes in place, and the website deploy replaces the site.
+
+| Situation | Action |
+|-----------|--------|
+| A platform/installer job failed | *Re-run failed jobs* on the tag's `main.yml` run, then re-run `ReleaseEvidence` and `VerifyRelease`. |
+| An asset is missing or corrupt on the release page | Re-run the job that uploads it; `VerifyRelease` fails until `SHA256SUMS` and the asset agree. |
+| Website deploy failed | Re-run the `Website` job; nothing else depends on it. |
+| `dev_build` is broken or deleted | Run `staging.yml` manually; it recreates the pre-release from the last commit whose builds all compiled. |
+| A wrong commit was tagged | Do not move the tag. Fix forward with `vX.Y.(Z+1)`; deleting a published tag needs the maintainers' explicit approval because downstream mirrors and Zenodo have already archived it. |
+
+Recovery never needs credentials on a local machine: signing, notarization
+and uploads run only in CI from repository secrets.
 
 ## What CI does on a `v*` tag (automatic)
 
@@ -43,6 +69,62 @@ git push origin vX.Y.Z
 | [`release-windows.yml`](https://github.com/mne-tools/mne-cpp/blob/main/.github/workflows/release-windows.yml) | Windows dynamic + static `.zip` |
 | [`release-installer.yml`](https://github.com/mne-tools/mne-cpp/blob/main/.github/workflows/release-installer.yml) | QtIFW cross-platform installers |
 | [`release-sdk.yml`](https://github.com/mne-tools/mne-cpp/blob/main/.github/workflows/release-sdk.yml) | `mnecpp-X.Y.Z-sdk-<plat>.tar.gz` (CMake `find_package`) |
+
+## Code signing
+
+Tagged releases are signed or they fail; `staging` and `main` builds stay
+unsigned. `release-evidence.json` and the release notes record the status of
+every artifact, and `SHA256SUMS` covers all of them.
+
+**Windows (Authenticode via [SignPath Foundation](https://signpath.org)).**
+The [`signpath-sign`](https://github.com/mne-tools/mne-cpp/blob/main/.github/actions/signpath-sign/action.yml)
+action submits the deployment `.zip` files and the installer `.exe` to the
+SignPath project `mne-cpp` (signing policy `release-signing`) and verifies
+every signed file with `signtool verify /pa /all /tw`. Repository settings:
+
+| Kind | Name | Value |
+|------|------|-------|
+| Secret | `SIGNPATH_API_TOKEN` | API token of a submitter in the SignPath project |
+| Variable | `SIGNPATH_ORGANIZATION_ID` | SignPath organization ID |
+
+Artifact configurations in SignPath (files are uploaded unwrapped):
+
+```xml
+<!-- windows-archive -->
+<artifact-configuration xmlns="http://signpath.io/artifact-configuration/v1">
+  <zip-file>
+    <pe-file-set>
+      <include path="**/mne_*.exe" max-matches="unbounded" />
+      <include path="**/mne_*.dll" min-matches="0" max-matches="unbounded" />
+      <include path="**/mne_*_plugins/*.dll" min-matches="0" max-matches="unbounded" />
+      <for-each><authenticode-sign /></for-each>
+    </pe-file-set>
+  </zip-file>
+</artifact-configuration>
+
+<!-- windows-installer -->
+<artifact-configuration xmlns="http://signpath.io/artifact-configuration/v1">
+  <pe-file><authenticode-sign /></pe-file>
+</artifact-configuration>
+```
+
+**macOS (Developer ID, paid Apple Developer Program).**
+[`macos-codesign-setup`](https://github.com/mne-tools/mne-cpp/blob/main/.github/actions/macos-codesign-setup/action.yml)
+imports the certificate into a temporary keychain; the `.app` bundles are
+signed with the hardened runtime, and
+[`macos_notarize.sh`](https://github.com/mne-tools/mne-cpp/blob/main/scripts/deploy/macos_notarize.sh)
+signs, notarizes and staples each `.dmg`, then checks it with
+`codesign --verify`, `stapler validate` and `spctl --assess`. Secrets:
+`APPLE_DEVELOPER_ID_P12` (base64 `.p12`), `APPLE_DEVELOPER_ID_PASSWORD`,
+`APPLE_ID`, `APPLE_APP_PASSWORD` (app-specific password) and `APPLE_TEAM_ID`.
+The `.tar.gz` archives are covered by `SHA256SUMS` only.
+
+To release without an Apple Developer ID, set the repository variable
+`MACOS_SIGNING` to `unavailable`. The macOS builds are then only ad-hoc signed,
+the release candidate no longer asks for the Apple secrets, the release notes
+mark both `.dmg` images as unsigned and explain how to open them, and the
+release verification requires exactly that. Delete the variable once the Apple
+secrets are configured.
 
 ## Post-release
 
