@@ -72,8 +72,9 @@ and uploads run only in CI from repository secrets.
 
 ## Code signing
 
-Tagged releases are signed or they fail; `staging` and `main` builds stay
-unsigned. `release-evidence.json` and the release notes record the status of
+Tagged releases are signed or they fail, unless a platform is opted out below.
+The macOS `staging` and `main` builds are signed and notarized too; their
+Windows builds stay unsigned. `release-evidence.json` and the release notes record the status of
 every artifact, and `SHA256SUMS` covers all of them.
 
 **Windows (Authenticode via [SignPath Foundation](https://signpath.org)).**
@@ -118,6 +119,12 @@ the release candidate no longer asks for the Apple secrets, the release notes
 mark both `.dmg` images as unsigned and explain how to open them, and the
 release verification requires exactly that. Delete the variable once the Apple
 secrets are configured.
+
+Likewise, to release before SignPath's release certificate is active, set
+`WINDOWS_SIGNING` to `unavailable`. The Windows `.zip` and `.exe` assets are
+then not submitted to SignPath, the release notes mark them as unsigned and
+explain the SmartScreen warning, and the release verification requires exactly
+that. Delete the variable once the `release-signing` policy is valid.
 
 ## Post-release
 
